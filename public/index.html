@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автоинструктор — Запись на занятие</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🚗 Автоинструктор</h1>
+    <p>Запишитесь на занятие по вождению</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Свободное время</h2>
+      <div id="slots" class="slots">Загрузка...</div>
+    </section>
+
+    <section class="card" id="booking-form" style="display:none;">
+      <h2>Запись на занятие</h2>
+      <p>Выбранный слот: <strong id="selected-slot"></strong></p>
+      <form id="bookForm">
+        <input type="hidden" id="slotId">
+        <label>Ваше имя
+          <input type="text" id="name" required>
+        </label>
+        <label>Телефон
+          <input type="tel" id="phone" required placeholder="+7...">
+        </label>
+        <button type="submit" class="btn-primary">Записаться</button>
+        <button type="button" class="btn-secondary" onclick="cancelBooking()">Отмена</button>
+      </form>
+    </section>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <footer>
+    <a href="admin.html">Вход для администратора</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

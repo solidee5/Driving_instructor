@@ -1,0 +1,126 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #f0f4f8;
+  color: #1a202c;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  background: linear-gradient(135deg, #2b6cb0, #3182ce);
+  color: white;
+  padding: 32px 20px;
+  text-align: center;
+}
+header h1 { font-size: 2rem; margin-bottom: 8px; }
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  flex: 1;
+  width: 100%;
+}
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card h2 { margin-bottom: 16px; color: #2b6cb0; font-size: 1.4rem; }
+.slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+.slot {
+  padding: 14px;
+  background: #e6f2ff;
+  border: 2px solid #3182ce;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  font-weight: 500;
+}
+.slot:hover { background: #3182ce; color: white; transform: translateY(-2px); }
+.slot.booked {
+  background: #fed7d7;
+  border-color: #e53e3e;
+  cursor: default;
+  color: #742a2a;
+}
+.slot.booked:hover { transform: none; background: #fed7d7; color: #742a2a; }
+form label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+form input[type="text"],
+form input[type="tel"],
+form input[type="password"],
+form input[type="date"],
+form input[type="time"] {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  border: 1px solid #cbd5e0;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.btn-primary, .btn-secondary, .btn-danger {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.2s;
+}
+.btn-primary { background: #3182ce; color: white; }
+.btn-primary:hover { background: #2b6cb0; }
+.btn-secondary { background: #e2e8f0; color: #2d3748; }
+.btn-secondary:hover { background: #cbd5e0; }
+.btn-danger { background: #e53e3e; color: white; padding: 6px 12px; font-size: 0.9rem; }
+.btn-danger:hover { background: #c53030; }
+.btn-small { padding: 6px 12px; font-size: 0.9rem; }
+.inline-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.inline-form input { flex: 1; min-width: 140px; margin-top: 0; }
+.message {
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-top: 16px;
+  display: none;
+}
+.message.success { display: block; background: #c6f6d5; color: #22543d; }
+.message.error { display: block; background: #fed7d7; color: #742a2a; }
+.slot-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.slot-row:last-child { border-bottom: none; }
+.slot-info { flex: 1; min-width: 200px; }
+.slot-info strong { color: #2b6cb0; }
+.slot-info .student { color: #2d3748; font-size: 0.9rem; margin-top: 4px; }
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.badge.free { background: #c6f6d5; color: #22543d; }
+.badge.booked { background: #fed7d7; color: #742a2a; }
+.header-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.header-row h2 { margin-bottom: 0; }
+footer { text-align: center; padding: 20px; color: #718096; font-size: 0.9rem; }
+footer a { color: #3182ce; text-decoration: none; }
+footer a:hover { text-decoration: underline; }

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔧 Админ-панель</h1>
+  </header>
+
+  <main class="container">
+    <section id="login-section" class="card">
+      <h2>Вход</h2>
+      <form id="loginForm">
+        <label>Пароль
+          <input type="password" id="password" required>
+        </label>
+        <button type="submit" class="btn-primary">Войти</button>
+      </form>
+    </section>
+
+    <section id="admin-section" style="display:none;">
+      <div class="card">
+        <h2>Добавить свободное время</h2>
+        <form id="addSlotForm" class="inline-form">
+          <input type="date" id="newDate" required>
+          <input type="time" id="newTime" required>
+          <button type="submit" class="btn-primary">Добавить</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="header-row">
+          <h2>Все слоты</h2>
+          <button id="logoutBtn" class="btn-secondary">Выйти</button>
+        </div>
+        <div id="admin-slots">Загрузка...</div>
+      </div>
+    </section>
+
+    <div id="message" class="message"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
